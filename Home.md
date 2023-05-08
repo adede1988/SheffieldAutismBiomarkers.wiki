@@ -29,7 +29,7 @@ The scripts stitchFilesTogether.m and extractingFinalVariables.m were used to co
 Inferential statistics: 
 The R script effectSizeCalculations.R was used to perform all inferential statistics and generate many of the plots included in the final paper. It is highly specific to the particular set of analyses performed here. 
 
-**DATA: **
+**DATA:**
 In addition to code, this repository contains the extracted summary variables that were analyzed in this project. Specifically, there are three key .csv files: 
 autismBiomarkersAllData2.csv this file contains all of the extracted summary variables with one participant per row of the .csv file. 
 testSet.csv and trainSet.csv are the randomly split halves of the full dataset. The code used to perform the randomization can be found in the effectSizeCalculations.R script in a long comment. The randomization was performed only once. 
